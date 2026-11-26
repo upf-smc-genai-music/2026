@@ -1,7 +1,7 @@
 ---
 layout: about
 permalink: /
-title: Generative Algorithms for Sound and Music (2025-2026)
+title: Generative Algorithms for Sound and Music (2026-2027)
 description: UPF Music Technology Group | MSc Sound and Music Computing
 logo: MTG-logo.svg
 news: true
@@ -16,7 +16,6 @@ The first part of the *Generative Algorithms for Sound and Music* course focuses
 * Apply genetic algorithms and transformer-based architectures to symbolic music generation
 * Evaluate generative music systems using subjective, objective, and market-driven metrics
 * Identify and address real-world challenges in generative music development
-* Use the Hugging Face Transformers library to run and fine-tune pre-trained symbolic models
 
 #### Part Two
 * Develop an understanding of the deep learning techniques used for generative audio.

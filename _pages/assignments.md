@@ -123,8 +123,8 @@ Depending on the number of teams, you may be asked to present your work in class
 * Be ready with a MIDI rendering, and a score of one of the outputs of your system. We’ll try to play the output in class with live musicians. If not, we’ll fall back to the MIDI.
 
 ### Deadlines
-* The assignment is due by **February 15th** at midnight on GitHub Classroom
-* Your team will (possibly) present on February 16th in class
+* The assignment is due by **February 14th** at midnight on GitHub Classroom
+* Your team will (possibly) present on February 15th in class
 
 ### Final Notes
 
@@ -204,8 +204,8 @@ You are encouraged to read at least the following paper:
 
 ### Deadlines
 
-- The assignment is due by **February 15th** at midnight on GitHub Classroom
-- Your team will (possibly) present on February 16th in class
+- The assignment is due by **February 14th** at midnight on GitHub Classroom
+- Your team will (possibly) present on February 15th in class
 
 Looking forward to hearing your machines channel their inner Johann Sebastian. 😉
 
@@ -264,8 +264,8 @@ This isn’t required, but experimenting with these ideas could make the system 
 
 ### Deadlines
 
-The final project is due by **February 16th** at midnight on GitHub Classroom
-Your team will present on February 17th in class
+The final project is due by **February 15th** at midnight on GitHub Classroom
+Your team will present on February 16th in class
 
 ### Final Notes
 I’m confident this project will be a lot of fun and a chance to let your creativity shine. If you deliver a killer generative music system, it will grab attention at the conference and open doors for us all.

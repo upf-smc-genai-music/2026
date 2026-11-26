@@ -13,7 +13,7 @@ title: Lectures
 
 ### Lecture 1: Course Introduction
 
-**When**: January 12th 2026, 14:00–15:00 Room 52.329
+**When**: January 11th 2027, 14:00–15:00 Room 52.329
 
 **What**: Introduction to the course, its structure, philosophy, and evaluation.
 
@@ -28,7 +28,7 @@ Before taking this lecture, students are expected to have watched the following 
 7. [Limitations and Future Vision](https://www.youtube.com/watch?v=viR9q61wV4Q&list=PL-wATfeyAMNqAPjwGT3ikEz3gMo23pl-D&index=8)
 
 ### Lecture 2: End-to-End Generative Music Project
-**When**: January 12th 2026, 15:00–16:30 Room 52.329
+**When**: January 11th 2027, 15:00–16:30 Room 52.329
 
 **What**:
 * Steps to run a generative music project in a real-world setting
@@ -36,7 +36,7 @@ Before taking this lecture, students are expected to have watched the following 
 * Real-world challenges, tips and tricks
 
 ### Lecture 3: Evaluation
-**When**: January 13th 2026, 10:30–11:30 Room 52.101
+**When**: January 12th 2027, 10:30–11:30 Room 52.101
 
 **What**:
 * Objective evaluation metrics
@@ -45,8 +45,10 @@ Before taking this lecture, students are expected to have watched the following 
 * Market-driven evaluation metrics
 * Real-world problems, and possible solutions
 
+Video: Fréchet Audio Distance (FAD) [[video](#TODO-fad-video)] **[TODO: add FAD video link]**
+
 ### Lecture 4: Genetic Algorithms
-**When**: January 13th 2026, 11:30–13:00 Room 52.101
+**When**: January 12th 2027, 11:30–13:00 Room 52.101
 
 **What**:
 * Genetic algorithms for music generation
@@ -60,7 +62,7 @@ Before taking this lecture, students are expected to have watched the following 
 
 ### Lecture 5: Transformers
 
-**When**: January 26th 2026, 14:00–16:30 Room 52.329
+**When**: January 25th 2027, 14:00–16:30 Room 52.329
 
 **What**:
 
@@ -76,7 +78,7 @@ Before taking this lecture, students are expected to have watched the following 
 3. Melody Generation with Transformers \[[video](https://www.youtube.com/watch?v=j4LABY2d7k4&list=PL-wATfeyAMNqAPjwGT3ikEz3gMo23pl-D&index=19)\] \[[code](https://github.com/musikalkemist/generativemusicaicourse/tree/main/19.%20Melody%20generation%20with%20transformers/Code)\]
 
 ### Lecture 6: Transformer Tokenizers
-**When**: January 27th 2026, 10:30–11:30 Room 54.004
+**When**: January 26th 2027, 10:30–11:30 Room 54.004
 
 **What**:
 * Tokenizers for MIDI / symbolic representations
@@ -84,7 +86,7 @@ Before taking this lecture, students are expected to have watched the following 
 
 
 ### Lecture 7:  Advanced Transformer Architectures
-**When**: January 27th 2026, 11:30–13:00 Room 54.004
+**When**: January 26th 2027, 11:30–13:00 Room 54.004
 
 **What**:
 * SOTA transformer systems for symbolic music generation
@@ -103,7 +105,7 @@ Optional reading:
 
 ### Lecture 8: Code Assignments
 
-**When**: February 16th 2026, 14:00-16:00 Room 52.329
+**When**: February 15th 2027, 14:00-16:00 Room 52.329
 
 **What**:
 
@@ -111,14 +113,14 @@ Optional reading:
 * Evaluate results together + get feedback
 
 ### Lecture 9: Career Advice
-**When**: February 16th 2026, 16:00–16:30 Room 52.329
+**When**: February 15th 2027, 16:00–16:30 Room 52.329
 
 **What**:
 * How to get a career in generative music
 * Q&A
 
 ### Lecture 10: Final Project Presentations
-**When**: February 17th 2026, 10:30–13:00 Room 52.105
+**When**: February 16th 2027, 10:30–13:00 Room 52.105
 
 **What**:
 * Present final project
@@ -127,7 +129,7 @@ Optional reading:
 ### Extra Tutorial Class: Hugging Face Transformers
 This class is taught by Fernando and Andreas.
 
-**When**: January 29th 2026, 14:00–16:30 Room 52.329
+**When**: January 28th 2027, 14:00–16:30 Room 52.329
 
 **What**:
 * Inference + Fine Tuning with Hugging Face Transformers
@@ -149,7 +151,7 @@ Slides [[CMC_0_Intro](https://drive.google.com/file/d/17SqQoT6LKyf9Xq2g41B6IZJDZ
 
 ### Week 1: Audio modeling Introduction; Sound Model Factory
 
-**When:** **Monday, February 9th** 2026, 14:00–17:00 Room 52.329
+**When:** **Monday, February 8th** 2027, 14:00–17:00 Room 52.329
 
 **What:**
 
@@ -181,7 +183,7 @@ Slides [[CMC_2a_Representation&SoundModeling.pptx](https://docs.google.com/prese
 ---
 ### ---   Week XX : Back to Symbolic --- 
 
-**When:** **February 16th, 17th - Symbolic Final Projects
+**When:** **February 15th, 16th - Symbolic Final Projects
 
 ---
 
@@ -189,7 +191,7 @@ Slides [[CMC_2a_Representation&SoundModeling.pptx](https://docs.google.com/prese
 
 ### Week 2: Representation & Codecs
 
-**When:** **Monday, February 23rd** 2026, 14:00–17:00 Room 52.329
+**When:** **Monday, February 22nd** 2027, 14:00–17:00 Room 52.329
 
 **What:**
 
@@ -211,7 +213,7 @@ Slides: [[]CMC_2b_Representation&SouondModeling.pptx](https://docs.google.com/pr
 
 ### Week 3: Style, DDSP and Rave
 
-**When:** **Monday,  March 2nd** 2026, 14:00–17:00 Room 52.329
+**When:** **Monday,  March 1st** 2027, 14:00–17:00 Room 52.329
 
 **What:**
 
@@ -232,7 +234,7 @@ slides [[Link](https://docs.google.com/presentation/d/1bCOFaJ-q1jKe3BrDLBzy9UBj5
 
 ### Week 4: Transformers for Audio
 
-**When:** **Monday,  March 9th** 2026, 14:00–17:00 Room 52.329
+**When:** **Monday,  March 8th** 2027, 14:00–17:00 Room 52.329
 
 * **What:**
 
@@ -271,7 +273,7 @@ slides [[Link](https://docs.google.com/presentation/d/1bCOFaJ-q1jKe3BrDLBzy9UBj5
 
 ### Week 5: Text2Audio & Evaluation for generative models
 
-**When:** **Monday,  March 16th** 2026, 14:00–17:00 Room 52.329
+**When:** **Monday,  March 15th** 2027, 14:00–17:00 Room 52.329
 
 * **What:**
 

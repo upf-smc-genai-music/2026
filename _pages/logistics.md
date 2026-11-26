@@ -33,10 +33,10 @@ The deliverable for the code assignments and Final Project is a repository with 
 
 ### Deadlines
 The pre-class quizzes would be open as follows:
-* *Genetic Algorithms quiz*: January 12th noon - January 13th noon
-* *Transformer quiz*: January 25th noon - January 26th noon
-* The two **code assignments** are due by February 15th at midnight
-* The final project is due by February 16th at midnight
+* *Genetic Algorithms quiz*: January 11th noon - January 12th noon
+* *Transformer quiz*: January 24th noon - January 25th noon
+* The two **code assignments** are due by February 14th at midnight
+* The final project is due by February 15th at midnight
 
 
 ### Evaluation
@@ -58,9 +58,11 @@ Final Project and Coding Assignments will be graded on a scale of 1 to 10 based 
 
 ### Office Hours
 
-Students can book 15-minute slots (individually or in groups) with Valerio Velardo via this [Calendly page](https://cal.com/valerio-velardo-c9eoxh/office-hours-with-valerio), from 18:30–19:30 every Wednesday from January 14th until February 18th
+Students can book 15-minute slots (individually or in groups) with Valerio Velardo via this [Calendly page](https://cal.com/valerio-velardo-c9eoxh/office-hours-with-valerio), from 18:30–19:30 every Wednesday from January 13th until February 17th
 
 Students can reserve time with Fernando and Andreas (TAs) through MTG Slack.
+
+Students can also book time with the TA via this [Calendly page](#TODO-calendly-link). **[TODO: add Calendly link]**
 
 ### Communication
 
