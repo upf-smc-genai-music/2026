@@ -45,7 +45,7 @@ Before taking this lecture, students are expected to have watched the following 
 * Market-driven evaluation metrics
 * Real-world problems, and possible solutions
 
-Video: Fréchet Audio Distance (FAD) [[video](#TODO-fad-video)] **[TODO: add FAD video link]**
+Video: Fréchet Audio Distance (FAD) [[video](https://www.youtube.com/watch?v=oCn02gUD8MU)]
 
 ### Lecture 4: Genetic Algorithms
 **When**: January 12th 2027, 11:30–13:00 Room 52.101
