@@ -47,4 +47,9 @@ Theory classes will focus on advanced aspects of the techniques, building on the
 
 Practical classes will center on code implementation of the assignments / final project. Students’ will present their solutions, discuss with the class, and get feedback from the professors.
 
+### Course Websites by Year
+* **2026-27** (current edition): [upf-smc-genai-music.github.io/2026-genai-course](https://upf-smc-genai-music.github.io/2026-genai-course/)
+* **2025-26**: [upf-smc-genai-music.github.io/2025-genai-course](https://upf-smc-genai-music.github.io/2025-genai-course/)
+* **2024-25**: [upf-smc-genai-music.github.io/2024-25-genai-course](https://upf-smc-genai-music.github.io/2024-25-genai-course/)
+
 ***
