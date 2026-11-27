@@ -126,14 +126,12 @@ Optional reading:
 * Present final project
 * Get feedback
 
-### Extra Tutorial Class: Hugging Face Transformers
+### Extra Tutorial Class: TBD
 This class is taught by Arjun and Yuhang.
 
 **When**: TBD, Room TBD
 
-**What**:
-* Inference + Fine Tuning with Hugging Face Transformers
-* Using pre-trained symbolic models
+**What**: TBD
 
 Before taking this lecture, students are expected to have installed the following libraries and coded along the code walkthrough:
 * Hugging Face Transformers [[blog](https://huggingface.co/docs/transformers/en/quicktour)]

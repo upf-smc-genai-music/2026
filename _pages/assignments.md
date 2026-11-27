@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /assignments/
-title: Assignments
+title: Assignments P1
 ---
 
 * (The list will be replaced with the table of contents.)

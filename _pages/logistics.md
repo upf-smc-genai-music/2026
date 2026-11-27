@@ -66,6 +66,6 @@ Students can also book time with the TA via this [Calendly page](#TODO-calendly-
 
 ### Communication
 
-For general questions, please use the dedicated Slack channel on the MTG workspace: **#smc25-musicgen**. This channel will serve as a hub for asynchronous communication and updates for all students, so make sure to check it regularly.
+For general questions, please use the dedicated Slack channel on the MTG workspace: **#smc26-musicgen**. This channel will serve as a hub for asynchronous communication and updates for all students, so make sure to check it regularly.
 
 For individual questions, doubts, or ideas, feel free to send a direct message to Valerio Velardo, Arjun, and Yuhang in the MTG Slack.
