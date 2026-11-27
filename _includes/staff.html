@@ -54,7 +54,7 @@
         {% endif %}
         <div class="staff-info">
           <h3><a href="{{ ta.url }}" target="_blank">{{ ta.name }}</a></h3>
-          <p><i class="fas fa-envelope"></i> <a href="mailto:{{ ta.email | encode_email }}" target="_blank">{{ ta.email }}</a></p>
+          {% if ta.email %}<p><i class="fas fa-envelope"></i> <a href="mailto:{{ ta.email | encode_email }}" target="_blank">{{ ta.email }}</a></p>{% endif %}
           <p><i class="fas fa-clock"></i> {{ ta.office-hours }}</p>
           {% if ta.location %}<p><i class="fas fa-map-marker-alt"></i> {{ ta.location }}</p>{% endif %}
         </div>

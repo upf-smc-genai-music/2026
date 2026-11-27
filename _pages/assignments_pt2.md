@@ -146,7 +146,7 @@ Sound textures can be recorded or generated using any appropriate technology. So
 
 ### Deadlines
 
-* The assignment is due by **February 22nd** before class on GitHub Classroom (**you may work in pairs**)
+* The assignment is due by **TBD** before class on GitHub Classroom (**you may work in pairs**)
 * Your dataset should be sharable for others in the class and for demoing.
 * Invitation to create github classroom repository for dataset assignment: (see Slack)
   
@@ -181,7 +181,7 @@ The dataset you created is ready for the next stage of preparation, then for tra
 
 ### Deadlines
 
-* The assignments are due by **March 1st** before class on GitHub Classrooms. These are individual assignments. 
+* The assignments are due by **TBD** before class on GitHub Classrooms. These are individual assignments. 
 
 ---
 ## **Final Assignment : Generative Audio Research Paper**
@@ -232,4 +232,4 @@ Please choose a topic you find interesting and want to learn more about in conne
 
 ### Deadline
 
-* The assignments are due by midnight Friday **March 19**. These are individual assignments, though you should feel free to discuss with your classmates. 
+* The assignments are due by midnight on **TBD**. These are individual assignments, though you should feel free to discuss with your classmates. 

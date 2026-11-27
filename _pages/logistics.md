@@ -33,10 +33,10 @@ The deliverable for the code assignments and Final Project is a repository with 
 
 ### Deadlines
 The pre-class quizzes would be open as follows:
-* *Genetic Algorithms quiz*: January 11th noon - January 12th noon
-* *Transformer quiz*: January 24th noon - January 25th noon
-* The two **code assignments** are due by February 14th at midnight
-* The final project is due by February 15th at midnight
+* *Genetic Algorithms quiz*: TBD
+* *Transformer quiz*: TBD
+* The two **code assignments** are due by TBD at midnight
+* The final project is due by TBD at midnight
 
 
 ### Evaluation
@@ -58,9 +58,9 @@ Final Project and Coding Assignments will be graded on a scale of 1 to 10 based 
 
 ### Office Hours
 
-Students can book 15-minute slots (individually or in groups) with Valerio Velardo via this [Calendly page](https://cal.com/valerio-velardo-c9eoxh/office-hours-with-valerio), from 18:30–19:30 every Wednesday from January 13th until February 17th
+Students can book 15-minute slots (individually or in groups) with Valerio Velardo via this [Calendly page](https://cal.com/valerio-velardo-c9eoxh/office-hours-with-valerio), at times TBD
 
-Students can reserve time with Fernando and Andreas (TAs) through MTG Slack.
+Students can reserve time with Arjun and Yuhang (TAs) through MTG Slack.
 
 Students can also book time with the TA via this [Calendly page](#TODO-calendly-link). **[TODO: add Calendly link]**
 
@@ -68,4 +68,4 @@ Students can also book time with the TA via this [Calendly page](#TODO-calendly-
 
 For general questions, please use the dedicated Slack channel on the MTG workspace: **#smc25-musicgen**. This channel will serve as a hub for asynchronous communication and updates for all students, so make sure to check it regularly.
 
-For individual questions, doubts, or ideas, feel free to send a direct message to Valerio Velardo, Fernando, and Andreas  in the MTG Slack (@Valerio Velardo, @AndreasP, @Fernando).
+For individual questions, doubts, or ideas, feel free to send a direct message to Valerio Velardo, Arjun, and Yuhang in the MTG Slack.
