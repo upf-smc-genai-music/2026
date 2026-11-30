@@ -15,10 +15,10 @@ Part 1 of the course will use Python. All coding assignments should be coded in 
 
 ### Tasks
 #### Pre-class quizzes
-Students will be required to submit a quiz on the current technology before each class. The quizzes will test their understanding of the concepts discussed in the assigned pre-class videos. There will be two quizzes, covering **Genetic Algorithms** and **Transformers**.
+Students will be required to submit a quiz on the current technology before class. The quizzes will test their understanding of the concepts discussed in the assigned pre-class videos. There will be two quizzes, covering **Genetic Algorithms** and **Transformers**.
 
 #### Coding Assignments
-There will be two coding assignments—one for each technique introduced in the course. Coding assignments will be done in groups of **three** or **four** people.
+There will be two coding assignments. Coding assignments will be done in groups of **three** or **four** people.
 
 #### Final Project
 
@@ -58,7 +58,7 @@ Final Project and Coding Assignments will be graded on a scale of 1 to 10 based 
 
 ### Office Hours
 
-Students can book 15-minute slots (individually or in groups) with Valerio Velardo via this [Calendly page](https://cal.com/valerio-velardo-c9eoxh/office-hours-with-valerio), at times TBD
+Students can book 15-minute slots (individually or in groups) with Valerio Velardo via this [Calendly page](https://calendly.com/valerio-velardo/office-hours-gen-mus-mtg?month=2027-01), at times TBD
 
 Students can reserve time with Arjun and Yuhang (TAs) through MTG Slack.
 

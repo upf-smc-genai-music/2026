@@ -126,18 +126,15 @@ Optional reading:
 * Present final project
 * Get feedback
 
-### Extra Tutorial Class: TBD
+### Extra Class: Current Research in Music Understanding and Generation
 This class is taught by Arjun and Yuhang.
 
 **When**: TBD, Room TBD
 
-**What**: TBD
-
-Before taking this lecture, students are expected to have installed the following libraries and coded along the code walkthrough:
-* Hugging Face Transformers [[blog](https://huggingface.co/docs/transformers/en/quicktour)]
-* Hugging Face MidiGPT2 [[blog](https://huggingface.co/xingjianll/midi-gpt2)]
-* Hugging Face PEFT (Parameter-Efficient Fine-Tuning) [[blog](https://huggingface.co/docs/peft/quicktour)]
-* Hugging Face LoRA [[blog](https://huggingface.co/docs/peft/package_reference/lora)]
+**What**:
+* An introduction to The Sound of AI Labs and the research it works on
+* JEPA (Joint-Embedding Predictive Architecture) for music understanding: learning representations by predicting in embedding space rather than reconstructing raw audio or tokens
+* Hierarchical and schema-based representations of music, and how they support both music understanding and generation
 
 ---
 

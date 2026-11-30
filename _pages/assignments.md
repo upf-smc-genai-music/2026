@@ -244,7 +244,7 @@ Feel free to explore similar approaches or develop your own unique concept!
 Here’s what I need by the end of the sprint:
 
 * **1. Code Repository:**
-  * A repo containing the Python 3.10 program on GitHub Classroom
+  * A repo containing the Python 3.10 program.
   * Please write clean, professional, and well-documented code, as it will be handed over to the production team for further development if needed.
 
 * **2. 10-minute Presentation (live):**

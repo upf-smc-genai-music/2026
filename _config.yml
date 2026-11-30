@@ -15,7 +15,7 @@ livereload: true
 # -----------------------------------------------------------------------------
 # Social integration
 # -----------------------------------------------------------------------------
-github_username: musikalkemist/smc-musicgen-course
+github_username: upf-smc-genai-music/2026-slides
 google_analytics:
 youtube_channel:
 rss:  # notes rss
