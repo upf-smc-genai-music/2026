@@ -126,8 +126,8 @@ Optional reading:
 * Present final project
 * Get feedback
 
-### Extra Class: Current Research in Music Understanding and Generation
-This class is taught by Arjun and Yuhang.
+### Extra Class: TBD
+This class is taught by Yuhang.
 
 **When**: TBD, Room TBD
 

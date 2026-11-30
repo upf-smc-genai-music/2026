@@ -62,7 +62,7 @@ Students can book 15-minute slots (individually or in groups) with Valerio Velar
 
 Students can reserve time with Arjun and Yuhang (TAs) through MTG Slack.
 
-Students can also book time with the TA via this [Calendly page](#TODO-calendly-link). **[TODO: add Calendly link]**
+Students can also book time with the TAs via this [booking page](https://calendar.app.google/nKsZ7B5nKuLJEGoF8).
 
 ### Communication
 
