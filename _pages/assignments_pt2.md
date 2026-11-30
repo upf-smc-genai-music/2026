@@ -146,9 +146,9 @@ Sound textures can be recorded or generated using any appropriate technology. So
 
 ### Deadlines
 
-* The assignment is due by **TBD** before class on GitHub Classroom (**you may work in pairs**)
+* The assignment is due by **TBD** before class, submitted via the course submission sheet (link on Slack) (**you may work in pairs**)
 * Your dataset should be sharable for others in the class and for demoing.
-* Invitation to create github classroom repository for dataset assignment: (see Slack)
+* The template repository for the dataset assignment is shared on Slack.
   
 
 ### Final Notes
@@ -166,7 +166,7 @@ The dataset you created is ready for the next stage of preparation, then for tra
 #### 1.2 📝 train.ipynb -  train (i suggest 75 "epochs") at first 
 #### 1.3 📝inference.ipynb -  inference (interactive)
 
-join the github classroom "classNN" for template and submission. Be prepared to share it in class!
+Start from the "classNN" template repository (link on Slack) and submit your repository link via the course submission sheet (link on Slack). Be prepared to share it in class!
 
 
 ---
@@ -177,11 +177,11 @@ The dataset you created is ready for the next stage of preparation, then for tra
 #### 1.1 📝Explore!
 * This project repository has the "starter" Encodec utilities for moving between audio, tokens, and latents. Please push your understanding of Encodec by visualizing and listening to manipulation is the latent space. We talked about things like making a histogram of latent component values, plotting latent vector components over time (looking for correlation with sound qualities), looking at the magnitude or clustering properties of the latents, morphing between two different sounds in the Encodec latent space, generating random latents, you could try time expansion or compression in the latents space, explore what happens when cut a latent representation of sound into segments, decode each piece separately, and splice the resulting audio together (as a function of segment size), whatever it is that you are curious about or that provides a bit of scientific/creative insight. 
 
-📁 join the github classroom "Encodec" for template and submission .Put your commented code in the notebook on the repository. Be prepared to share it in class!
+📁 Start from the "Encodec" template repository (link on Slack) and submit your repository link via the course submission sheet (link on Slack). Put your commented code in the notebook in the repository. Be prepared to share it in class!
 
 ### Deadlines
 
-* The assignments are due by **TBD** before class on GitHub Classrooms. These are individual assignments. 
+* The assignments are due by **TBD** before class, submitted via the course submission sheet (link on Slack). These are individual assignments. 
 
 ---
 ## **Final Assignment : Generative Audio Research Paper**

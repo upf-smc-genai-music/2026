@@ -29,7 +29,7 @@ The task will be to design and implement a symbolic generative music system. Thi
 The Final Project will be done in groups of three or four people – **the same who worked on the coding assignments together**.
 
 #### Deliverables
-The deliverable for the code assignments and Final Project is a repository with the implementation code in the course GitHub Classroom.
+The deliverable for the code assignments and Final Project is a GitHub repository with the implementation code, submitted via the course submission sheet (link on Slack).
 
 ### Deadlines
 The pre-class quizzes would be open as follows:

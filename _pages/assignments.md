@@ -11,7 +11,7 @@ title: Assignments P1
 
 ## Assignments Submission
 
-To submit an assignment, add your implementation to the Github Classroom Repository for each assignment.
+To submit an assignment, push your implementation to a GitHub repository and add the repository link to the course submission sheet (link on Slack).
 
 The repository should include:
 
@@ -123,7 +123,7 @@ Depending on the number of teams, you may be asked to present your work in class
 * Be ready with a MIDI rendering, and a score of one of the outputs of your system. We’ll try to play the output in class with live musicians. If not, we’ll fall back to the MIDI.
 
 ### Deadlines
-* The assignment is due by **TBD** at midnight on GitHub Classroom
+* The assignment is due by **TBD** at midnight, submitted via the course submission sheet (link on Slack)
 * Your team will (possibly) present on TBD in class
 
 ### Final Notes
@@ -204,7 +204,7 @@ You are encouraged to read at least the following paper:
 
 ### Deadlines
 
-- The assignment is due by **TBD** at midnight on GitHub Classroom
+- The assignment is due by **TBD** at midnight, submitted via the course submission sheet (link on Slack)
 - Your team will (possibly) present on TBD in class
 
 Looking forward to hearing your machines channel their inner Johann Sebastian. 😉
@@ -264,7 +264,7 @@ This isn’t required, but experimenting with these ideas could make the system 
 
 ### Deadlines
 
-The final project is due by **TBD** at midnight on GitHub Classroom
+The final project is due by **TBD** at midnight, submitted via the course submission sheet (link on Slack)
 Your team will present on TBD in class
 
 ### Final Notes
