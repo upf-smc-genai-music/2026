@@ -9,6 +9,27 @@ title: Lectures
 
 ***
 
+## Provisional Schedule
+
+*This schedule is provisional and may change. Rooms are TBD.*
+
+**Week 1**
+* Thursday, January 14th, afternoon (15:30-18:00)
+* Friday, January 15th, morning (10:30-13:00)
+
+**Week 2**
+* Thursday, January 28th, afternoon (15:30-18:00)
+* Friday, January 29th, morning (10:30-13:00)
+
+**Week 3**
+* Thursday, February 18th, afternoon (15:30-18:00)
+* Friday, February 19th, morning (10:30-13:00)
+
+**Extra session (led by Yuhang)**
+* Thursday, January 21st, afternoon (15:30-18:00)
+
+***
+
 ## Part 1
 
 ### Lecture 1: Course Introduction
@@ -129,7 +150,7 @@ Optional reading:
 ### Extra Class: TBD
 This class is taught by Yuhang.
 
-**When**: TBD, Room TBD
+**When**: Thursday, January 21st, 15:30-18:00 (provisional), Room TBD
 
 **What**:
 * An introduction to The Sound of AI Labs and the research it works on
