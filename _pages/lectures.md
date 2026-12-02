@@ -9,32 +9,11 @@ title: Lectures
 
 ***
 
-## Provisional Schedule
-
-*This schedule is provisional and may change. Rooms are TBD.*
-
-**Week 1**
-* Thursday, January 14th, afternoon (15:30-18:00)
-* Friday, January 15th, morning (10:30-13:00)
-
-**Week 2**
-* Thursday, January 28th, afternoon (15:30-18:00)
-* Friday, January 29th, morning (10:30-13:00)
-
-**Week 3**
-* Thursday, February 18th, afternoon (15:30-18:00)
-* Friday, February 19th, morning (10:30-13:00)
-
-**Extra session (led by Yuhang)**
-* Thursday, January 21st, afternoon (15:30-18:00)
-
-***
-
 ## Part 1
 
 ### Lecture 1: Course Introduction
 
-**When**: TBD, Room TBD
+**When**: Thursday, January 14th, 15:30-18:00 (provisional), Room TBD
 
 **What**: Introduction to the course, its structure, philosophy, and evaluation.
 
@@ -49,7 +28,7 @@ Before taking this lecture, students are expected to have watched the following 
 7. [Limitations and Future Vision](https://www.youtube.com/watch?v=viR9q61wV4Q&list=PL-wATfeyAMNqAPjwGT3ikEz3gMo23pl-D&index=8)
 
 ### Lecture 2: End-to-End Generative Music Project
-**When**: TBD, Room TBD
+**When**: Friday, January 15th, 10:30-13:00 (provisional), Room TBD
 
 **What**:
 * Steps to run a generative music project in a real-world setting
@@ -57,7 +36,7 @@ Before taking this lecture, students are expected to have watched the following 
 * Real-world challenges, tips and tricks
 
 ### Lecture 3: Evaluation
-**When**: TBD, Room TBD
+**When**: Thursday, January 28th, 15:30-18:00 (provisional), Room TBD
 
 **What**:
 * Objective evaluation metrics
@@ -69,7 +48,7 @@ Before taking this lecture, students are expected to have watched the following 
 Video: Fréchet Audio Distance (FAD) [[video](https://www.youtube.com/watch?v=oCn02gUD8MU)]
 
 ### Lecture 4: Genetic Algorithms
-**When**: TBD, Room TBD
+**When**: Friday, January 29th, 10:30-13:00 (provisional), Room TBD
 
 **What**:
 * Genetic algorithms for music generation
@@ -83,7 +62,7 @@ Before taking this lecture, students are expected to have watched the following 
 
 ### Lecture 5: Transformers
 
-**When**: TBD, Room TBD
+**When**: Thursday, February 18th, 15:30-18:00 (provisional), Room TBD
 
 **What**:
 
@@ -99,7 +78,7 @@ Before taking this lecture, students are expected to have watched the following 
 3. Melody Generation with Transformers \[[video](https://www.youtube.com/watch?v=j4LABY2d7k4&list=PL-wATfeyAMNqAPjwGT3ikEz3gMo23pl-D&index=19)\] \[[code](https://github.com/musikalkemist/generativemusicaicourse/tree/main/19.%20Melody%20generation%20with%20transformers/Code)\]
 
 ### Lecture 6: Transformer Tokenizers
-**When**: TBD, Room TBD
+**When**: Friday, February 19th, 10:30-13:00 (provisional), Room TBD
 
 **What**:
 * Tokenizers for MIDI / symbolic representations
