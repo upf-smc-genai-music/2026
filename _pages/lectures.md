@@ -13,7 +13,7 @@ title: Lectures
 
 ### Lecture 1: Course Introduction
 
-**When**: Thursday, January 14th 2027, 15:30–16:30, Room 54.004 (Aula informàtica)
+**When**: Thursday, January 14th 2027, 15:30–18:00, Room 54.004 (Aula informàtica)
 
 **What**: Introduction to the course, its structure, philosophy, and evaluation.
 
@@ -28,7 +28,7 @@ Before taking this lecture, students are expected to have watched the following 
 7. [Limitations and Future Vision](https://www.youtube.com/watch?v=viR9q61wV4Q&list=PL-wATfeyAMNqAPjwGT3ikEz3gMo23pl-D&index=8)
 
 ### Lecture 2: End-to-End Generative Music Project
-**When**: Thursday, January 14th 2027, 16:30–18:00, Room 54.004 (Aula informàtica)
+**When**: Thursday, January 14th 2027, 15:30–18:00, Room 54.004 (Aula informàtica)
 
 **What**:
 * Steps to run a generative music project in a real-world setting
@@ -36,7 +36,7 @@ Before taking this lecture, students are expected to have watched the following 
 * Real-world challenges, tips and tricks
 
 ### Lecture 3: Evaluation
-**When**: Friday, January 15th 2027, 10:30–11:30, Room 52.217 (Aula Híbrida)
+**When**: Friday, January 15th 2027, 10:30–13:00, Room 52.217 (Aula Híbrida)
 
 **What**:
 * Objective evaluation metrics
@@ -48,7 +48,7 @@ Before taking this lecture, students are expected to have watched the following 
 Video: Fréchet Audio Distance (FAD) [[video](https://www.youtube.com/watch?v=oCn02gUD8MU)]
 
 ### Lecture 4: Genetic Algorithms
-**When**: Friday, January 15th 2027, 11:30–13:00, Room 52.217 (Aula Híbrida)
+**When**: Friday, January 15th 2027, 10:30–13:00, Room 52.217 (Aula Híbrida)
 
 **What**:
 * Genetic algorithms for music generation
@@ -78,7 +78,7 @@ Before taking this lecture, students are expected to have watched the following 
 3. Melody Generation with Transformers \[[video](https://www.youtube.com/watch?v=j4LABY2d7k4&list=PL-wATfeyAMNqAPjwGT3ikEz3gMo23pl-D&index=19)\] \[[code](https://github.com/musikalkemist/generativemusicaicourse/tree/main/19.%20Melody%20generation%20with%20transformers/Code)\]
 
 ### Lecture 6: Transformer Tokenizers
-**When**: Friday, January 29th 2027, 10:30–11:30, Room 52.217 (Aula Híbrida)
+**When**: Friday, January 29th 2027, 10:30–13:00, Room 52.217 (Aula Híbrida)
 
 **What**:
 * Tokenizers for MIDI / symbolic representations
@@ -86,7 +86,7 @@ Before taking this lecture, students are expected to have watched the following 
 
 
 ### Lecture 7:  Advanced Transformer Architectures
-**When**: Friday, January 29th 2027, 11:30–13:00, Room 52.217 (Aula Híbrida)
+**When**: Friday, January 29th 2027, 10:30–13:00, Room 52.217 (Aula Híbrida)
 
 **What**:
 * SOTA transformer systems for symbolic music generation
@@ -105,7 +105,7 @@ Optional reading:
 
 ### Lecture 8: Code Assignments
 
-**When**: Thursday, February 18th 2027, 15:30–17:30, Room 54.004 (Aula informàtica)
+**When**: Thursday, February 18th 2027, 15:30–18:00, Room 54.004 (Aula informàtica)
 
 **What**:
 
@@ -113,7 +113,7 @@ Optional reading:
 * Evaluate results together + get feedback
 
 ### Lecture 9: Career Advice
-**When**: Thursday, February 18th 2027, 17:30–18:00, Room 54.004 (Aula informàtica)
+**When**: Thursday, February 18th 2027, 15:30–18:00, Room 54.004 (Aula informàtica)
 
 **What**:
 * How to get a career in generative music
