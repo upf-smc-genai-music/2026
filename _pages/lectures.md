@@ -78,6 +78,8 @@ Before taking this lecture, students are expected to have watched the following 
 3. Melody Generation with Transformers \[[video](https://www.youtube.com/watch?v=j4LABY2d7k4&list=PL-wATfeyAMNqAPjwGT3ikEz3gMo23pl-D&index=19)\] \[[code](https://github.com/musikalkemist/generativemusicaicourse/tree/main/19.%20Melody%20generation%20with%20transformers/Code)\]
 
 ### Lecture 6: Transformer Tokenizers
+This class is taught by Arjun.
+
 **When**: Friday, January 29th 2027, 10:30–11:30, Room 52.217 (Aula Híbrida)
 
 **What**:
